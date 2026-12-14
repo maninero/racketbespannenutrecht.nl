@@ -1,0 +1,23 @@
+RewriteEngine On
+# Preserve certificate renewal validation.
+RewriteRule ^\.well-known/acme-challenge/ - [L]
+RewriteCond %{HTTP_HOST} !^racketbespannenutrecht\.nl$ [NC]
+RewriteRule ^ https://racketbespannenutrecht.nl%{REQUEST_URI} [R=301,L,NE]
+# TLS is terminated at the hosting proxy.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+RewriteRule ^ https://racketbespannenutrecht.nl%{REQUEST_URI} [R=301,L,NE]
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/xml image/svg+xml text/plain
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
