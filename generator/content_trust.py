@@ -104,8 +104,7 @@ T['over-mike'] = {'related': ['werkwijze', 'snaren', 'spanning'],
         'h1_plain': 'Over Mike, KNLTB-tenniscoach',
         'intro': 'Achter Racketbespannen Utrecht staat Mike, KNLTB-tenniscoach. Hij bespant elk racket zelf, met de hand, en denkt met je '
                  'mee over de snaar en spanning die bij jouw spel passen.',
-        'body': '      <!-- PLACEHOLDER (optioneel): eigen foto van Mike op de baan in plaats van de sfeerfoto hierboven. -->\n'
-                '      <h2>Van de baan, voor jouw racket</h2>\n'
+        'body':                 '      <h2>Van de baan, voor jouw racket</h2>\n'
                 '      <p>Als tenniscoach staat Mike op de baan met spelers van elk niveau. Hij ziet hoe ze slaan, wat ze prettig vinden '
                 'en waar ze tegenaan lopen. Die kennis neemt hij mee naar het bespannen. Je krijgt dus geen standaardbespanning, maar '
                 'advies van iemand die weet hoe snaar en spanning op de baan uitpakken.</p>\n'
@@ -132,6 +131,7 @@ T['over-mike'] = {'related': ['werkwijze', 'snaren', 'spanning'],
         'ld_extra': [{'@type': 'Person',
                       '@id': 'https://racketbespannenutrecht.nl/#mike',
                       'name': 'Mike',
+                      'image': 'https://racketbespannenutrecht.nl/assets/img/mike-coach.jpg',
                       'jobTitle': 'KNLTB-tenniscoach',
                       'worksFor': {'@id': 'https://racketbespannenutrecht.nl/#bespanservice'},
                       'knowsLanguage': ['nl', 'en']},
@@ -154,8 +154,7 @@ T['over-mike'] = {'related': ['werkwijze', 'snaren', 'spanning'],
         'h1_plain': 'About Mike, KNLTB tennis coach',
         'intro': 'Racketbespannen Utrecht is run by Mike, a KNLTB tennis coach. He strings every racket himself, by hand, and helps you '
                  'choose the string and tension that suit your game.',
-        'body': '      <!-- PLACEHOLDER (optional): own photo of Mike on court instead of the stock photo above. -->\n'
-                '      <h2>From the court to your racket</h2>\n'
+        'body':                 '      <h2>From the court to your racket</h2>\n'
                 '      <p>As a tennis coach, Mike is on court with players of every level. He sees how they hit, what they like and what '
                 "they struggle with. He brings that knowledge to stringing. So you don't get a one-size-fits-all string job, but advice "
                 'from someone who knows how strings and tension play out on court.</p>\n'
@@ -182,6 +181,7 @@ T['over-mike'] = {'related': ['werkwijze', 'snaren', 'spanning'],
         'ld_extra': [{'@type': 'Person',
                       '@id': 'https://racketbespannenutrecht.nl/#mike',
                       'name': 'Mike',
+                      'image': 'https://racketbespannenutrecht.nl/assets/img/mike-coach.jpg',
                       'jobTitle': 'KNLTB tennis coach',
                       'worksFor': {'@id': 'https://racketbespannenutrecht.nl/#bespanservice'},
                       'knowsLanguage': ['nl', 'en']},
