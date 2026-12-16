@@ -129,7 +129,7 @@ PHOTOS = {
     },
     'over-mike': {
         # Mike's own photo (portrait, 15 Dec 2026), shown centred at its natural shape instead of the wide crop
-        "src": 'mike-coach.jpg', "width": 960, "height": 1156,
+        "src": 'mike-coach.jpg', "width": 600, "height": 722,
         "style": 'max-height:none;width:min(100%,480px);margin:0 auto',
         'nl': {"alt": 'Mike, KNLTB-tenniscoach, met racket en ballenmand op een gravelbaan',
                "caption": 'Mike op de baan'},
