@@ -128,11 +128,13 @@ PHOTOS = {
                "caption": 'Stock photo: <a href="https://unsplash.com/@invisiblelity?utm_source=racketbespannenutrecht&utm_medium=referral" target="_blank" rel="noopener">Invisible</a> on <a href="https://unsplash.com/photos/k5O16uwTXAY?utm_source=racketbespannenutrecht&utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>'},
     },
     'over-mike': {
-        "src": 'player-court.jpg',
-        'nl': {"alt": 'Speler met racket en bal op een gravelbaan',
-               "caption": 'Sfeerfoto: <a href="https://unsplash.com/@gonchifacello?utm_source=racketbespannenutrecht&amp;utm_medium=referral" target="_blank" rel="noopener">Gonzalo Facello</a> op <a href="https://unsplash.com/photos/RjCo6j0BkU8?utm_source=racketbespannenutrecht&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>'},
-        'en': {"alt": 'Player with racket and ball on a clay court',
-               "caption": 'Stock photo: <a href="https://unsplash.com/@gonchifacello?utm_source=racketbespannenutrecht&amp;utm_medium=referral" target="_blank" rel="noopener">Gonzalo Facello</a> on <a href="https://unsplash.com/photos/RjCo6j0BkU8?utm_source=racketbespannenutrecht&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>'},
+        # Mike's own photo (portrait, 15 Dec 2026), shown centred at its natural shape instead of the wide crop
+        "src": 'mike-coach.jpg', "width": 600, "height": 722,
+        "style": 'max-height:none;width:min(100%,480px);margin:0 auto',
+        'nl': {"alt": 'Mike, KNLTB-tenniscoach, met racket en ballenmand op een gravelbaan',
+               "caption": 'Mike op de baan'},
+        'en': {"alt": 'Mike, KNLTB tennis coach, with racket and ball basket on a clay court',
+               "caption": 'Mike on court'},
     },
     'snaar-pros-pro-synthetic': {
         "src": 'strings-closeup.jpg',

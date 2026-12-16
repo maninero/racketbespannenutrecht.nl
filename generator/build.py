@@ -152,8 +152,10 @@ def render(key, page, pages, lang):
     og_alt = "en_GB" if lang == "nl" else "nl_NL"
     ph = PHOTOS[key]
     img = f"{BASE}/assets/img/{ph['src']}"
-    photo_html = (f'<figure class="page-photo"><img src="/assets/img/{ph["src"]}" alt="{esc(ph[lang]["alt"])}" width="1400" height="788" '
-                  f'decoding="async"><figcaption>{ph[lang]["caption"]}</figcaption></figure>')
+    pw, phh = ph.get("width", 1400), ph.get("height", 788)
+    pstyle = f' style="{ph["style"]}"' if ph.get("style") else ""
+    photo_html = (f'<figure class="page-photo"><img src="/assets/img/{ph["src"]}" alt="{esc(ph[lang]["alt"])}" width="{pw}" height="{phh}" '
+                  f'decoding="async"{pstyle}><figcaption>{ph[lang]["caption"]}</figcaption></figure>')
     robots = "noindex,follow" if page.get("noindex") else "index,follow"
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -174,8 +176,8 @@ def render(key, page, pages, lang):
   <meta property="og:description" content="{esc(p['desc'])}">
   <meta property="og:url" content="{url(page, lang)}">
   <meta property="og:image" content="{img}">
-  <meta property="og:image:width" content="1400">
-  <meta property="og:image:height" content="788">
+  <meta property="og:image:width" content="{pw}">
+  <meta property="og:image:height" content="{phh}">
   <meta property="og:site_name" content="Racketbespannen Utrecht">
   <meta property="og:locale:alternate" content="{og_alt}">
   <meta name="twitter:card" content="summary_large_image">
